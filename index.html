@@ -4168,9 +4168,11 @@
     @keyframes bandScroll { to { transform: translateX(-50%); } }
 
     .piece-watermark { position: absolute; pointer-events: none; color: rgba(245, 245, 247, 0.028); z-index: 0; }
-    /* destaques em cinza sólido — preto & branco Checkmat */
-    .programs-heading .accent-ember, .manifesto-headline .accent-phrase, .booking-heading span, .accent-ember.outline {
-      color: #8E8E96 !important; -webkit-text-fill-color: #8E8E96; -webkit-text-stroke: 0; text-shadow: none !important; background: none !important; }
+    /* destaques vazados: contorno limpo + sombra 3D — preto & branco Checkmat */
+    .programs-heading .accent-ember, .manifesto-headline .accent-phrase, .manifesto-headline .scroll-word.accent.lit, .booking-heading span, .accent-ember.outline {
+      color: #050505 !important; -webkit-text-fill-color: #050505; -webkit-text-stroke: 0; background: none !important; letter-spacing: 0.012em;
+      text-shadow: 2.20px 0.00px 0 #F5F5F7, 2.13px 0.57px 0 #F5F5F7, 1.91px 1.10px 0 #F5F5F7, 1.56px 1.56px 0 #F5F5F7, 1.10px 1.91px 0 #F5F5F7, 0.57px 2.13px 0 #F5F5F7, 0.00px 2.20px 0 #F5F5F7, -0.57px 2.13px 0 #F5F5F7, -1.10px 1.91px 0 #F5F5F7, -1.56px 1.56px 0 #F5F5F7, -1.91px 1.10px 0 #F5F5F7, -2.13px 0.57px 0 #F5F5F7, -2.20px 0.00px 0 #F5F5F7, -2.13px -0.57px 0 #F5F5F7, -1.91px -1.10px 0 #F5F5F7, -1.56px -1.56px 0 #F5F5F7, -1.10px -1.91px 0 #F5F5F7, -0.57px -2.13px 0 #F5F5F7, -0.00px -2.20px 0 #F5F5F7, 0.57px -2.13px 0 #F5F5F7, 1.10px -1.91px 0 #F5F5F7, 1.56px -1.56px 0 #F5F5F7, 1.91px -1.10px 0 #F5F5F7, 2.13px -0.57px 0 #F5F5F7, 4px 4px 0 #2E2E33, 5px 5px 0 #2E2E33 !important; }
+    .programs-heading .accent-ember *, .manifesto-headline .accent-phrase *, .booking-heading span * { color: inherit !important; -webkit-text-fill-color: inherit; text-shadow: inherit !important; }
     .piece-watermark .chess-piece { width: 100%; height: auto; }
 
     .card-icon-box .chess-piece { width: 24px; height: 24px; }
