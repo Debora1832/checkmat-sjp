@@ -10,9 +10,11 @@ Site estático (HTML, CSS e JavaScript puros), pronto para o **GitHub Pages**.
 3. Em **Branch**, selecione `main` e a pasta `/ (root)` e clique em **Save**.
 4. Em 1 a 2 minutos o site fica no ar em `https://<usuario>.github.io/<repositorio>/`.
 
+## Contato
+- **WhatsApp (Mestre Japa):** +55 41 99976-6868
+- **Instagram:** [@checkmatsaojosedospinhais](https://instagram.com/checkmatsaojosedospinhais)
+
 ## Antes de divulgar
-- **WhatsApp:** os botões usam o número provisório `5541900000000`. Troque pelo número real em `index.html`.
-- **Instagram:** está como `@checkmatsjp`. Confirme o perfil correto.
 - **Fotos de modelo:** os arquivos `foto-checkmat-1` a `foto-checkmat-8` são provisórios. Substitua por fotos da equipe mantendo os mesmos nomes.
 - **Vídeos:** adicione `video-1.mp4` a `video-4.mp4` (verticais, curtos) para a seção de vídeos.
 - **Grade de horários:** é ilustrativa. Atualize com os horários reais.
