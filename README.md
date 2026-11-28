@@ -14,6 +14,12 @@ Site estático (HTML, CSS e JavaScript puros), pronto para o **GitHub Pages**.
 - **WhatsApp (Mestre Japa):** +55 41 99976-6868
 - **Instagram:** [@checkmatsaojosedospinhais](https://instagram.com/checkmatsaojosedospinhais)
 
+## Pré-lançamento da nova sede
+A pasta [`inauguracao/`](inauguracao/) traz o site de pré-lançamento da sede própria (R. Rafael Puchetti, 70 – Jardim Itália), com contagem regressiva para **13/02/2027 às 9h**, vantagens da pré-matrícula e formulário que envia os dados pelo WhatsApp.
+
+- Endereço publicado: `https://<usuario>.github.io/<repositorio>/inauguracao/`
+- Fotos da obra: salve como `inauguracao/obra-1.jpg` para aparecer na seção “A nova sede”.
+
 ## Antes de divulgar
 - **Fotos de modelo:** os arquivos `foto-checkmat-1` a `foto-checkmat-8` são provisórios. Substitua por fotos da equipe mantendo os mesmos nomes.
 - **Vídeos:** adicione `video-1.mp4` a `video-4.mp4` (verticais, curtos) para a seção de vídeos.
