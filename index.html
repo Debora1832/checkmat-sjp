@@ -4161,9 +4161,9 @@
     .brand-band { position: relative; overflow: hidden; padding: 26px 0; border-top: 1px solid var(--border-hairline); border-bottom: 1px solid var(--border-hairline); background: #050505; }
     .brand-band-track { display: flex; width: max-content; align-items: center; gap: 44px; animation: bandScroll 38s linear infinite; }
     .brand-band-word { font-family: var(--font-hero-sans); font-weight: 800; font-size: clamp(54px, 9vw, 128px); line-height: 1; letter-spacing: -0.04em; text-transform: uppercase;
-      color: #3A3A40; white-space: nowrap; }
-    .brand-band-word.solid { color: #F5F5F7; -webkit-text-stroke: 0; }
-    .brand-band-word.gold { color: #8E8E96; }
+      color: #050505; letter-spacing: -0.02em; white-space: nowrap; text-shadow: 3.00px 0.00px 0 #F5F5F7, 2.92px 0.67px 0 #F5F5F7, 2.70px 1.30px 0 #F5F5F7, 2.35px 1.87px 0 #F5F5F7, 1.87px 2.35px 0 #F5F5F7, 1.30px 2.70px 0 #F5F5F7, 0.67px 2.92px 0 #F5F5F7, 0.00px 3.00px 0 #F5F5F7, -0.67px 2.92px 0 #F5F5F7, -1.30px 2.70px 0 #F5F5F7, -1.87px 2.35px 0 #F5F5F7, -2.35px 1.87px 0 #F5F5F7, -2.70px 1.30px 0 #F5F5F7, -2.92px 0.67px 0 #F5F5F7, -3.00px 0.00px 0 #F5F5F7, -2.92px -0.67px 0 #F5F5F7, -2.70px -1.30px 0 #F5F5F7, -2.35px -1.87px 0 #F5F5F7, -1.87px -2.35px 0 #F5F5F7, -1.30px -2.70px 0 #F5F5F7, -0.67px -2.92px 0 #F5F5F7, -0.00px -3.00px 0 #F5F5F7, 0.67px -2.92px 0 #F5F5F7, 1.30px -2.70px 0 #F5F5F7, 1.87px -2.35px 0 #F5F5F7, 2.35px -1.87px 0 #F5F5F7, 2.70px -1.30px 0 #F5F5F7, 2.92px -0.67px 0 #F5F5F7, 7px 7px 0 #2E2E33, 8px 8px 0 #2E2E33, 0 0 24px rgba(255,255,255,.4), 0 0 60px rgba(255,255,255,.22); }
+    .brand-band-word.solid { color: #F5F5F7; -webkit-text-stroke: 0; letter-spacing: -0.045em; text-shadow: 0 0 30px rgba(255,255,255,.25); }
+    .brand-band-word.gold { }
     .brand-band .chess-piece { width: clamp(44px, 6vw, 84px); height: auto; color: var(--accent-ember); flex-shrink: 0; }
     @keyframes bandScroll { to { transform: translateX(-50%); } }
 
@@ -4171,7 +4171,7 @@
     /* destaques vazados: contorno limpo + sombra 3D — preto & branco Checkmat */
     .programs-heading .accent-ember, .manifesto-headline .accent-phrase, .manifesto-headline .scroll-word.accent.lit, .booking-heading span, .accent-ember.outline {
       color: #050505 !important; -webkit-text-fill-color: #050505; -webkit-text-stroke: 0; background: none !important; letter-spacing: 0.012em;
-      text-shadow: 2.20px 0.00px 0 #F5F5F7, 2.13px 0.57px 0 #F5F5F7, 1.91px 1.10px 0 #F5F5F7, 1.56px 1.56px 0 #F5F5F7, 1.10px 1.91px 0 #F5F5F7, 0.57px 2.13px 0 #F5F5F7, 0.00px 2.20px 0 #F5F5F7, -0.57px 2.13px 0 #F5F5F7, -1.10px 1.91px 0 #F5F5F7, -1.56px 1.56px 0 #F5F5F7, -1.91px 1.10px 0 #F5F5F7, -2.13px 0.57px 0 #F5F5F7, -2.20px 0.00px 0 #F5F5F7, -2.13px -0.57px 0 #F5F5F7, -1.91px -1.10px 0 #F5F5F7, -1.56px -1.56px 0 #F5F5F7, -1.10px -1.91px 0 #F5F5F7, -0.57px -2.13px 0 #F5F5F7, -0.00px -2.20px 0 #F5F5F7, 0.57px -2.13px 0 #F5F5F7, 1.10px -1.91px 0 #F5F5F7, 1.56px -1.56px 0 #F5F5F7, 1.91px -1.10px 0 #F5F5F7, 2.13px -0.57px 0 #F5F5F7, 4px 4px 0 #2E2E33, 5px 5px 0 #2E2E33 !important; }
+      text-shadow: 2.20px 0.00px 0 #F5F5F7, 2.13px 0.57px 0 #F5F5F7, 1.91px 1.10px 0 #F5F5F7, 1.56px 1.56px 0 #F5F5F7, 1.10px 1.91px 0 #F5F5F7, 0.57px 2.13px 0 #F5F5F7, 0.00px 2.20px 0 #F5F5F7, -0.57px 2.13px 0 #F5F5F7, -1.10px 1.91px 0 #F5F5F7, -1.56px 1.56px 0 #F5F5F7, -1.91px 1.10px 0 #F5F5F7, -2.13px 0.57px 0 #F5F5F7, -2.20px 0.00px 0 #F5F5F7, -2.13px -0.57px 0 #F5F5F7, -1.91px -1.10px 0 #F5F5F7, -1.56px -1.56px 0 #F5F5F7, -1.10px -1.91px 0 #F5F5F7, -0.57px -2.13px 0 #F5F5F7, -0.00px -2.20px 0 #F5F5F7, 0.57px -2.13px 0 #F5F5F7, 1.10px -1.91px 0 #F5F5F7, 1.56px -1.56px 0 #F5F5F7, 1.91px -1.10px 0 #F5F5F7, 2.13px -0.57px 0 #F5F5F7, 4px 4px 0 #2E2E33, 5px 5px 0 #2E2E33, 0 0 18px rgba(255,255,255,.45), 0 0 42px rgba(255,255,255,.25) !important; }
     .programs-heading .accent-ember *, .manifesto-headline .accent-phrase *, .booking-heading span * { color: inherit !important; -webkit-text-fill-color: inherit; text-shadow: inherit !important; }
     .piece-watermark .chess-piece { width: 100%; height: auto; }
 
