@@ -15,10 +15,10 @@ Site estático (HTML, CSS e JavaScript puros), pronto para o **GitHub Pages**.
 - **Instagram:** [@checkmatsaojosedospinhais](https://instagram.com/checkmatsaojosedospinhais)
 
 ## Pré-lançamento da nova sede
-A pasta [`inauguracao/`](inauguracao/) traz o site de pré-lançamento da sede própria (R. Rafael Puchetti, 70 – Jardim Itália), com contagem regressiva para **13/02/2027 às 9h**, vantagens da pré-matrícula e formulário que envia os dados pelo WhatsApp.
+A pasta [`inauguracao/`](inauguracao/) é o site de pré-lançamento da sede própria (R. Rafael Puchetti, 70 – Jardim Itália), com visual próprio (tema claro): relógio de xadrez com contagem regressiva para **13/02/2027 às 9h**, vantagens da pré-matrícula, tabuleiro interativo com as 6 etapas da luta, turmas, mapa, professor e formulário que envia os dados pelo WhatsApp.
 
 - Endereço publicado: `https://<usuario>.github.io/<repositorio>/inauguracao/`
-- Fotos da obra: salve como `inauguracao/obra-1.jpg` para aparecer na seção “A nova sede”.
+- Fotos da obra: salve como `inauguracao/obra-1.jpg`, `obra-2.jpg` e `obra-3.jpg` — aparecem sozinhas na seção “A nova sede”.
 
 ## Antes de divulgar
 - **Fotos de modelo:** os arquivos `foto-checkmat-1` a `foto-checkmat-8` são provisórios. Substitua por fotos da equipe mantendo os mesmos nomes.

@@ -4160,16 +4160,16 @@
     .brand-band { position: relative; overflow: hidden; padding: 26px 0; border-top: 1px solid var(--border-hairline); border-bottom: 1px solid var(--border-hairline); background: #050505; }
     .brand-band-track { display: flex; width: max-content; align-items: center; gap: 44px; animation: bandScroll 38s linear infinite; }
     .brand-band-word { font-family: var(--font-hero-sans); font-weight: 800; font-size: clamp(54px, 9vw, 128px); line-height: 1; letter-spacing: -0.04em; text-transform: uppercase;
-      color: transparent; -webkit-text-stroke: 1.4px rgba(245, 245, 247, 0.34); white-space: nowrap; }
+      color: #3A3A40; white-space: nowrap; }
     .brand-band-word.solid { color: #F5F5F7; -webkit-text-stroke: 0; }
-    .brand-band-word.gold { color: transparent; -webkit-text-stroke: 1.4px var(--accent-ember); }
+    .brand-band-word.gold { color: #8E8E96; }
     .brand-band .chess-piece { width: clamp(44px, 6vw, 84px); height: auto; color: var(--accent-ember); flex-shrink: 0; }
     @keyframes bandScroll { to { transform: translateX(-50%); } }
 
     .piece-watermark { position: absolute; pointer-events: none; color: rgba(245, 245, 247, 0.028); z-index: 0; }
-    /* destaques em branco vazado (contorno) — preto & branco Checkmat */
+    /* destaques em cinza sólido — preto & branco Checkmat */
     .programs-heading .accent-ember, .manifesto-headline .accent-phrase, .booking-heading span, .accent-ember.outline {
-      color: transparent !important; -webkit-text-fill-color: transparent; -webkit-text-stroke: 1.6px #F5F5F7; text-shadow: none !important; background: none !important; }
+      color: #8E8E96 !important; -webkit-text-fill-color: #8E8E96; -webkit-text-stroke: 0; text-shadow: none !important; background: none !important; }
     .piece-watermark .chess-piece { width: 100%; height: auto; }
 
     .card-icon-box .chess-piece { width: 24px; height: 24px; }
