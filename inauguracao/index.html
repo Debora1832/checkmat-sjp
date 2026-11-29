@@ -39,7 +39,7 @@
   .chess-piece { display: block; }
 
   /* ---------- tipografia ---------- */
-  .kicker { display: inline-flex; align-items: center; gap: 10px; font-size: 12px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: var(--muted); }
+  .kicker { display: inline-flex; align-items: center; gap: 10px; font-size: 15px; font-weight: 600; letter-spacing: -0.005em; color: var(--muted); }
   .kicker::before { content: ""; width: 14px; height: 14px; background: repeating-conic-gradient(var(--ink) 0 25%, transparent 0 50%) 0 0 / 7px 7px; }
   .h2 { font-size: clamp(34px, 4.6vw, 60px); font-weight: 900; line-height: .98; letter-spacing: -0.045em; margin-top: 14px; }
   .h2 .gray, .h1 .gray { color: var(--paper); letter-spacing: 0.01em; text-shadow: 2.20px 0.00px 0 #0C0C0D, 2.13px 0.57px 0 #0C0C0D, 1.91px 1.10px 0 #0C0C0D, 1.56px 1.56px 0 #0C0C0D, 1.10px 1.91px 0 #0C0C0D, 0.57px 2.13px 0 #0C0C0D, 0.00px 2.20px 0 #0C0C0D, -0.57px 2.13px 0 #0C0C0D, -1.10px 1.91px 0 #0C0C0D, -1.56px 1.56px 0 #0C0C0D, -1.91px 1.10px 0 #0C0C0D, -2.13px 0.57px 0 #0C0C0D, -2.20px 0.00px 0 #0C0C0D, -2.13px -0.57px 0 #0C0C0D, -1.91px -1.10px 0 #0C0C0D, -1.56px -1.56px 0 #0C0C0D, -1.10px -1.91px 0 #0C0C0D, -0.57px -2.13px 0 #0C0C0D, -0.00px -2.20px 0 #0C0C0D, 0.57px -2.13px 0 #0C0C0D, 1.10px -1.91px 0 #0C0C0D, 1.56px -1.56px 0 #0C0C0D, 1.91px -1.10px 0 #0C0C0D, 2.13px -0.57px 0 #0C0C0D, 4px 4px 0 #C9C8C1, 5px 5px 0 #C9C8C1; }
@@ -121,7 +121,7 @@
   .cc-face { background: var(--paper); color: var(--ink); border-radius: 18px; padding: 18px 14px 14px; display: grid; grid-template-columns: 1fr 1fr; text-align: center; box-shadow: inset 0 2px 10px rgba(0,0,0,.18); }
   .cc-face.active { box-shadow: inset 0 2px 10px rgba(0,0,0,.18), 0 0 0 3px var(--red); }
   .cc-unit b { display: block; font-size: clamp(40px, 6vw, 78px); font-weight: 900; letter-spacing: -0.05em; line-height: 1; font-variant-numeric: tabular-nums; }
-  .cc-unit small { display: block; margin-top: 8px; font-size: 11px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: var(--muted); }
+  .cc-unit small { display: block; margin-top: 8px; font-size: 13px; font-weight: 600; color: var(--muted); }
   .cc-unit + .cc-unit { border-left: 1px solid var(--line-2); }
   .cc-sec b { color: var(--red); }
   .cc-done { grid-column: 1 / -1; padding: 20px; font-size: clamp(22px, 3vw, 34px); font-weight: 900; letter-spacing: -0.03em; }
@@ -137,7 +137,6 @@
   .perks { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
   .perk { position: relative; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 30px 26px 26px; overflow: hidden; transition: transform .4s var(--ease), box-shadow .4s; }
   .perk::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 10px; background: repeating-conic-gradient(var(--ink) 0 25%, var(--card) 0 50%) 0 0 / 10px 10px; }
-  .perk:hover { transform: translateY(-6px); box-shadow: 0 30px 60px -36px rgba(0,0,0,.45); }
   .perk b { display: block; font-size: clamp(52px, 6vw, 80px); font-weight: 900; letter-spacing: -0.06em; line-height: 1; margin-top: 10px; }
   .perk b sup { font-size: .42em; letter-spacing: -0.02em; vertical-align: .9em; margin-left: 2px; }
   .perk .what { font-size: 18px; font-weight: 800; margin-top: 10px; letter-spacing: -0.01em; }
@@ -159,7 +158,7 @@
   .sq .num { position: absolute; left: 7px; bottom: 5px; font-size: 11px; font-weight: 800; opacity: .45; }
   .sq:nth-child(even) .num { color: #fff; }
   .board-info { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 30px; min-height: 230px; }
-  .board-info small { font-size: 12px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
+  .board-info small { font-size: 14px; font-weight: 600; color: var(--muted); }
   .board-info h3 { font-size: clamp(30px, 3.4vw, 44px); font-weight: 900; letter-spacing: -0.045em; line-height: 1; margin: 10px 0 12px; }
   .board-info p { color: var(--ink-2); }
   .board-info .steps { display: flex; gap: 6px; margin-top: 22px; }
@@ -173,7 +172,7 @@
   /* turmas */
   .classes { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
   .class { position: relative; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 26px 22px 22px; display: flex; flex-direction: column; transition: transform .4s var(--ease), box-shadow .4s, border-color .3s; }
-  .class:hover { transform: translateY(-6px); box-shadow: 0 30px 60px -36px rgba(0,0,0,.45); border-color: var(--line-2); }
+  .class:hover { border-color: var(--ink); }
   .belts { display: flex; gap: 4px; margin-bottom: 22px; }
   .belts i { flex: 1; height: 10px; border-radius: 2px; box-shadow: inset 0 0 0 1px rgba(0,0,0,.12); }
   .class h3 { font-size: 30px; font-weight: 900; letter-spacing: -0.045em; line-height: 1; }
@@ -191,7 +190,7 @@
   .place { display: grid; grid-template-columns: .9fr 1.1fr; gap: clamp(24px, 4vw, 56px); align-items: stretch; }
   .addr { display: flex; gap: 14px; padding: 18px 20px; border-radius: 14px; background: var(--card); border: 1px solid var(--line); margin-top: 12px; }
   .addr .chess-piece { width: 26px; height: 26px; flex-shrink: 0; margin-top: 2px; }
-  .addr small { display: block; font-size: 11px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
+  .addr small { display: block; font-size: 13px; font-weight: 600; color: var(--muted); }
   .addr b { display: block; font-size: 16px; letter-spacing: -0.01em; margin-top: 2px; }
   .addr a { display: inline-block; margin-top: 6px; font-size: 13px; font-weight: 700; color: var(--red); }
   .addr.new { border: 2px solid var(--ink); }
@@ -237,7 +236,7 @@
   .form-card h3 { font-size: 24px; font-weight: 900; letter-spacing: -0.035em; }
   .form-card .sub { color: var(--muted); font-size: 14px; margin-top: 4px; margin-bottom: 22px; }
   .f { display: grid; gap: 6px; margin-bottom: 14px; }
-  .f label { font-size: 12px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--ink-2); }
+  .f label { font-size: 14px; font-weight: 600; color: var(--ink-2); }
   .f input, .f select { width: 100%; font: inherit; font-size: 16px; color: var(--ink); background: var(--card); border: 1.5px solid var(--line-2); border-radius: 12px; padding: 13px 14px; outline: none; transition: border-color .2s, box-shadow .2s; -webkit-appearance: none; appearance: none; }
   .f select { background-image: linear-gradient(45deg, transparent 50%, var(--ink) 50%), linear-gradient(135deg, var(--ink) 50%, transparent 50%); background-position: calc(100% - 20px) 52%, calc(100% - 15px) 52%; background-size: 5px 5px; background-repeat: no-repeat; padding-right: 36px; }
   .f input:focus, .f select:focus { border-color: var(--ink); box-shadow: 0 0 0 4px rgba(12,12,13,.08); }
@@ -281,10 +280,10 @@
   .wa-float svg { width: 28px; height: 28px; }
 
   /* entrada suave dos elementos */
-  .rv { opacity: 0; transform: translateY(26px); transition: opacity .9s var(--ease), transform .9s var(--ease); }
-  .rv.in { opacity: 1; transform: none; }
-  .rv.d1 { transition-delay: .08s; } .rv.d2 { transition-delay: .16s; } .rv.d3 { transition-delay: .24s; }
-  @media (prefers-reduced-motion: reduce) { .rv { opacity: 1; transform: none; transition: none; } html { scroll-behavior: auto; } }
+  .hero .rv { opacity: 0; transform: translateY(22px); animation: heroIn .9s var(--ease) forwards; }
+  .hero .rv.d1 { animation-delay: .12s; } .hero .rv.d2 { animation-delay: .26s; } .hero .rv.d3 { animation-delay: .4s; }
+  @keyframes heroIn { to { opacity: 1; transform: none; } }
+  @media (prefers-reduced-motion: reduce) { .hero .rv { opacity: 1; transform: none; animation: none; } .pill i { animation: none; } html { scroll-behavior: auto; } }
 </style>
 </head>
 <body>
@@ -295,7 +294,7 @@
     <nav class="top-nav" aria-label="Seções">
       <a href="#relogio">Contagem</a><a href="#vantagens">Vantagens</a><a href="#turmas">Turmas</a><a href="#sede">A sede</a><a href="#professor">Professor</a><a href="#duvidas">Dúvidas</a>
     </nav>
-    <a href="#prematricula" class="btn btn-red">Pré-matrícula <span class="arr">→</span></a>
+    <a href="#prematricula" class="btn btn-red">Fazer pré-matrícula</a>
   </div>
 </header>
 
@@ -304,14 +303,14 @@
   <section class="hero">
     <div class="wrap">
       <div>
-        <span class="pill rv"><i></i>Sede própria • Jardim Itália • 13.02.2027</span>
+        <span class="pill rv"><i></i>Sede própria no Jardim Itália, abre em 13 de fevereiro</span>
         <h1 class="h1 rv d1">Nova casa.<br><span class="gray">Mesma estratégia.</span></h1>
         <p class="lead rv d2">A Checkmat SJP vai inaugurar sua sede própria em São José dos Pinhais. Jiu-jitsu infantil e adulto com o Prof. Leandro “Japa”, 25 anos de tatame e faixa-preta Checkmat. As vagas da inauguração já estão abertas.</p>
         <div class="hero-ctas rv d3">
-          <a href="#prematricula" class="btn btn-red">Garantir minha vaga <span class="arr">→</span></a>
+          <a href="#prematricula" class="btn btn-red">Fazer pré-matrícula</a>
           <a href="#sede" class="btn btn-line">Conhecer a nova sede</a>
         </div>
-        <div class="proof rv d3"><span>25 anos de tatame</span><span>Faixa-preta Checkmat</span><span>Kids, adulto, feminino e no-gi</span></div>
+        <div class="proof rv d3"><span>Faixa-preta Checkmat</span><span>Turmas kids, adulto, feminino e no-gi</span></div>
       </div>
       <div class="photo rv d2">
         <div class="photo-frame"><img src="professor-leandro-japa-azul.jpg" alt="Prof. Leandro Japa de kimono azul e faixa-preta" width="900" height="1125" fetchpriority="high"></div>
@@ -324,15 +323,15 @@
   <!-- RELÓGIO DE XADREZ -->
   <section class="clock-band" id="relogio" aria-labelledby="relogioTitulo">
     <div class="wrap">
-      <div class="rv">
+      <div>
         <span class="kicker">Relógio da partida</span>
         <h2 class="h2" id="relogioTitulo">A partida <span class="gray">começa em</span></h2>
         <div class="when">
-          <span><b>13 de fevereiro de 2027</b> • sábado, às 9h</span>
+          <span><b>Sábado, 13 de fevereiro de 2027, às 9h</b></span>
           <span>R. Rafael Puchetti, 70 – Jardim Itália</span>
         </div>
       </div>
-      <div class="chess-clock rv d1" aria-live="polite">
+      <div class="chess-clock" aria-live="polite">
         <div class="cc-buttons" aria-hidden="true"><span class="cc-btn"></span><span class="cc-btn on"></span></div>
         <div class="cc-body" data-countdown>
           <div class="cc-face"><div class="cc-unit"><b data-cd="d">--</b><small>Dias</small></div><div class="cc-unit"><b data-cd="h">--</b><small>Horas</small></div></div>
@@ -346,13 +345,13 @@
   <section class="block" id="vantagens">
     <div class="wrap">
       <div class="sec-head">
-        <div class="rv"><span class="kicker">Pré-matrícula</span><h2 class="h2">Quem chega primeiro <span class="gray">sai na frente.</span></h2></div>
-        <p class="lead rv d1">Vantagens exclusivas para quem garantir a vaga antes da inauguração da nova sede.</p>
+        <div><span class="kicker">Pré-matrícula</span><h2 class="h2">Quem chega primeiro <span class="gray">sai na frente.</span></h2></div>
+        <p class="lead">Vantagens para quem fizer a pré-matrícula antes da inauguração da nova sede.</p>
       </div>
       <div class="perks">
-        <div class="perk rv"><span class="tag">Matrícula</span><b>R$ 0</b><div class="what">Matrícula isenta</div><p>Sem taxa de matrícula para pré-matriculados.</p></div>
-        <div class="perk rv d1"><span class="tag">Mensalidade</span><b>50<sup>%</sup></b><div class="what">Off no 1º mês</div><p>Metade do valor no primeiro mês de treino.</p></div>
-        <div class="perk rv d2"><span class="tag">Kimono</span><b>30<sup>%</sup></b><div class="what">Off no kimono</div><p>Desconto no kimono para estrear na sede nova.</p></div>
+        <div class="perk"><b>R$ 0</b><div class="what">Matrícula isenta</div><p>Sem taxa de matrícula para pré-matriculados.</p></div>
+        <div class="perk"><b>50<sup>%</sup></b><div class="what">Off no 1º mês</div><p>Metade do valor no primeiro mês de treino.</p></div>
+        <div class="perk"><b>30<sup>%</sup></b><div class="what">Off no kimono</div><p>Desconto no kimono para estrear na sede nova.</p></div>
       </div>
     </div>
   </section>
@@ -361,12 +360,12 @@
   <section class="block board-zone" id="estrategia">
     <div class="wrap">
       <div class="sec-head">
-        <div class="rv"><span class="kicker">Estratégia</span><h2 class="h2">A luta em <span class="gray">6 lances.</span></h2></div>
-        <p class="lead rv d1">No xadrez, o xeque-mate derruba o rei. No jiu-jitsu, é a finalização. Toque nas peças para ver cada etapa da luta.</p>
+        <div><span class="kicker">Estratégia</span><h2 class="h2">A luta em <span class="gray">6 lances.</span></h2></div>
+        <p class="lead">No xadrez, o xeque-mate derruba o rei. No jiu-jitsu, é a finalização. Toque nas peças para ver cada etapa da luta.</p>
       </div>
       <div class="board-layout">
-        <div class="board rv" role="tablist" aria-label="Peças e etapas da luta"><button type="button" class="sq" role="tab" aria-label="Peão: Fundamentos"><svg class="chess-piece" viewBox="0 0 45 45" fill="currentColor" aria-hidden="true"><circle cx="22.5" cy="11.5" r="6"/><path d="M16.5 20h12l-1.8 3.2c3.6 3.2 5.3 8.2 5.3 12.8H13c0-4.6 1.7-9.6 5.3-12.8z"/><rect x="10" y="36" width="25" height="5" rx="1.6"/></svg><span class="num">1</span></button><button type="button" class="sq" role="tab" aria-label="Cavalo: Raspagem"><svg class="chess-piece" viewBox="0 0 45 45" fill="currentColor" aria-hidden="true"><path d="M13 41h22v-3.5c0-9.5-1.6-16.4-4.4-21-2.2-3.6-5.4-6.4-9.6-7.8L20 4l-3.4 4.4c-3.6 1.6-6.6 5-8 9.4-.5 1.7.3 3 1.9 3.3l3.3-.3 2.9-2.4c1.4-.3 2.1.9 1.5 2.1-2.6 3.9-7.2 7.9-7.2 13.5z"/><circle cx="19" cy="13" r="1.4" fill="#000" fill-opacity=".55"/></svg><span class="num">2</span></button><button type="button" class="sq" role="tab" aria-label="Bispo: Passagem de guarda"><svg class="chess-piece" viewBox="0 0 45 45" fill="currentColor" aria-hidden="true"><circle cx="22.5" cy="6" r="2.8"/><path d="M22.5 9.5c-6 4.6-9 10-7 15.5 1 2.6 2.8 4 2.8 4h8.4s1.8-1.4 2.8-4c1.4-3.8.4-7.6-2.4-11l-4.6 5.4-1.8-1.4 4.6-5.6c-1-1.1-2-2-2.8-2.9z"/><rect x="15" y="30" width="15" height="3.6" rx="1"/><rect x="10" y="36" width="25" height="5" rx="1.6"/></svg><span class="num">3</span></button><button type="button" class="sq" role="tab" aria-label="Torre: Controle"><svg class="chess-piece" viewBox="0 0 45 45" fill="currentColor" aria-hidden="true"><path d="M11 6h5v4h4V6h5v4h4V6h5v9l-3.5 3.2V31l3.5 3.2V35H11v-.8l3.5-3.2V18.2L11 15z"/><rect x="9" y="36" width="27" height="5" rx="1.6"/></svg><span class="num">4</span></button><button type="button" class="sq" role="tab" aria-label="Dama: Pegada nas costas"><svg class="chess-piece" viewBox="0 0 45 45" fill="currentColor" aria-hidden="true"><circle cx="8.5" cy="11" r="2.8"/><circle cx="16" cy="7.5" r="2.8"/><circle cx="29" cy="7.5" r="2.8"/><circle cx="36.5" cy="11" r="2.8"/><circle cx="22.5" cy="6" r="2.8"/><path d="M9 14l4.5 17h18L36 14l-6.5 8-2.8-12-4.2 11-4.2-11-2.8 12z"/><rect x="12" y="32" width="21" height="3" rx="1"/><rect x="10" y="36" width="25" height="5" rx="1.6"/></svg><span class="num">5</span></button><button type="button" class="sq" role="tab" aria-label="Rei: Finalização"><svg class="chess-piece" viewBox="0 0 45 45" fill="currentColor" aria-hidden="true"><path d="M21 2h3v4h4v3h-4v4h-3V9h-4V6h4z"/><path d="M14.5 15h16c1.7 0 2.8 1.6 2.3 3.2L29 31H16l-3.8-12.8c-.5-1.6.6-3.2 2.3-3.2z"/><rect x="13" y="32" width="19" height="3" rx="1"/><rect x="10" y="36" width="25" height="5" rx="1.6"/></svg><span class="num">6</span></button></div>
-        <div class="board-info rv d1" id="boardInfo" role="tabpanel" aria-live="polite">
+        <div class="board" role="tablist" aria-label="Peças e etapas da luta"><button type="button" class="sq" role="tab" aria-label="Peão: Fundamentos"><svg class="chess-piece" viewBox="0 0 45 45" fill="currentColor" aria-hidden="true"><circle cx="22.5" cy="11.5" r="6"/><path d="M16.5 20h12l-1.8 3.2c3.6 3.2 5.3 8.2 5.3 12.8H13c0-4.6 1.7-9.6 5.3-12.8z"/><rect x="10" y="36" width="25" height="5" rx="1.6"/></svg><span class="num">1</span></button><button type="button" class="sq" role="tab" aria-label="Cavalo: Raspagem"><svg class="chess-piece" viewBox="0 0 45 45" fill="currentColor" aria-hidden="true"><path d="M13 41h22v-3.5c0-9.5-1.6-16.4-4.4-21-2.2-3.6-5.4-6.4-9.6-7.8L20 4l-3.4 4.4c-3.6 1.6-6.6 5-8 9.4-.5 1.7.3 3 1.9 3.3l3.3-.3 2.9-2.4c1.4-.3 2.1.9 1.5 2.1-2.6 3.9-7.2 7.9-7.2 13.5z"/><circle cx="19" cy="13" r="1.4" fill="#000" fill-opacity=".55"/></svg><span class="num">2</span></button><button type="button" class="sq" role="tab" aria-label="Bispo: Passagem de guarda"><svg class="chess-piece" viewBox="0 0 45 45" fill="currentColor" aria-hidden="true"><circle cx="22.5" cy="6" r="2.8"/><path d="M22.5 9.5c-6 4.6-9 10-7 15.5 1 2.6 2.8 4 2.8 4h8.4s1.8-1.4 2.8-4c1.4-3.8.4-7.6-2.4-11l-4.6 5.4-1.8-1.4 4.6-5.6c-1-1.1-2-2-2.8-2.9z"/><rect x="15" y="30" width="15" height="3.6" rx="1"/><rect x="10" y="36" width="25" height="5" rx="1.6"/></svg><span class="num">3</span></button><button type="button" class="sq" role="tab" aria-label="Torre: Controle"><svg class="chess-piece" viewBox="0 0 45 45" fill="currentColor" aria-hidden="true"><path d="M11 6h5v4h4V6h5v4h4V6h5v9l-3.5 3.2V31l3.5 3.2V35H11v-.8l3.5-3.2V18.2L11 15z"/><rect x="9" y="36" width="27" height="5" rx="1.6"/></svg><span class="num">4</span></button><button type="button" class="sq" role="tab" aria-label="Dama: Pegada nas costas"><svg class="chess-piece" viewBox="0 0 45 45" fill="currentColor" aria-hidden="true"><circle cx="8.5" cy="11" r="2.8"/><circle cx="16" cy="7.5" r="2.8"/><circle cx="29" cy="7.5" r="2.8"/><circle cx="36.5" cy="11" r="2.8"/><circle cx="22.5" cy="6" r="2.8"/><path d="M9 14l4.5 17h18L36 14l-6.5 8-2.8-12-4.2 11-4.2-11-2.8 12z"/><rect x="12" y="32" width="21" height="3" rx="1"/><rect x="10" y="36" width="25" height="5" rx="1.6"/></svg><span class="num">5</span></button><button type="button" class="sq" role="tab" aria-label="Rei: Finalização"><svg class="chess-piece" viewBox="0 0 45 45" fill="currentColor" aria-hidden="true"><path d="M21 2h3v4h4v3h-4v4h-3V9h-4V6h4z"/><path d="M14.5 15h16c1.7 0 2.8 1.6 2.3 3.2L29 31H16l-3.8-12.8c-.5-1.6.6-3.2 2.3-3.2z"/><rect x="13" y="32" width="19" height="3" rx="1"/><rect x="10" y="36" width="25" height="5" rx="1.6"/></svg><span class="num">6</span></button></div>
+        <div class="board-info" id="boardInfo" role="tabpanel" aria-live="polite">
           <div id="boardText"><small id="biPiece"></small><h3 id="biConcept"></h3><p id="biDesc"></p></div>
           <div class="steps" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
         </div>
@@ -378,37 +377,37 @@
   <section class="block" id="turmas">
     <div class="wrap">
       <div class="sec-head">
-        <div class="rv"><span class="kicker">Turmas da nova sede</span><h2 class="h2">Da branca à preta, <span class="gray">uma jogada por vez.</span></h2></div>
-        <p class="lead rv d1">Horários da nova sede divulgados na inauguração. Pré-matriculados recebem primeiro.</p>
+        <div><span class="kicker">Turmas da nova sede</span><h2 class="h2">Da branca à preta, <span class="gray">uma jogada por vez.</span></h2></div>
+        <p class="lead">Horários da nova sede divulgados na inauguração. Pré-matriculados recebem primeiro.</p>
       </div>
       <div class="classes">
-        <article class="class rv">
+        <article class="class">
           <div class="belts" aria-hidden="true"><i style="background:#8E9196"></i><i style="background:#F2C230"></i><i style="background:#EE7A1C"></i><i style="background:#2E8B3E"></i></div>
           <h3>Kids</h3><span class="who">Crianças e juvenil</span>
           <span class="motto">Todo campeão começa como peão.</span>
           <p>No tatame a criança aprende com segurança, se diverte e leva para a vida o que treina: disciplina, respeito e confiança.</p>
-          <a href="#prematricula" data-turma="Kids">Quero essa turma <span class="arr">→</span></a>
+          <a href="#prematricula" data-turma="Kids">Pré-matrícula na turma Kids</a>
         </article>
-        <article class="class rv d1">
+        <article class="class">
           <div class="belts" aria-hidden="true"><i style="background:#FFFFFF"></i><i style="background:#1F4FBF"></i><i style="background:#6B2FA3"></i><i style="background:#6B3E1F"></i><i style="background:#111"></i></div>
           <h3>Adulto</h3><span class="who">Iniciantes e graduados</span>
           <span class="motto">Pense duas jogadas à frente.</span>
           <p>Para quem nunca treinou e para quem quer evoluir: técnica, condicionamento, defesa pessoal e preparação para competição.</p>
-          <a href="#prematricula" data-turma="Adulto">Quero essa turma <span class="arr">→</span></a>
+          <a href="#prematricula" data-turma="Adulto">Pré-matrícula na turma Adulto</a>
         </article>
-        <article class="class rv d2">
+        <article class="class">
           <div class="belts" aria-hidden="true"><i style="background:#111"></i><i style="background:#D7262E"></i><i style="background:#111"></i></div>
           <h3>Feminino</h3><span class="who">Turma só para mulheres</span>
           <span class="motto">Confiança se treina.</span>
           <p>Defesa pessoal, condicionamento e confiança, num ambiente acolhedor e com a mesma técnica da equipe.</p>
-          <a href="#prematricula" data-turma="Feminino">Quero essa turma <span class="arr">→</span></a>
+          <a href="#prematricula" data-turma="Feminino">Pré-matrícula na turma Feminino</a>
         </article>
-        <article class="class rv d3">
+        <article class="class">
           <div class="belts" aria-hidden="true"><i style="background:#2B2B30"></i><i style="background:#2B2B30"></i><i style="background:#F7F6F2"></i><i style="background:#2B2B30"></i></div>
           <h3>No-Gi</h3><span class="who">Jiu-jitsu sem kimono</span>
           <span class="motto">Mais ritmo, mesma estratégia.</span>
           <p>De bermuda e rash guard: pegadas diferentes, transições rápidas e a base do grappling moderno.</p>
-          <a href="#prematricula" data-turma="No-Gi">Quero essa turma <span class="arr">→</span></a>
+          <a href="#prematricula" data-turma="No-Gi">Pré-matrícula na turma No-Gi</a>
         </article>
       </div>
     </div>
@@ -418,14 +417,14 @@
   <section class="block" id="sede" style="padding-top: 0;">
     <div class="wrap">
       <div class="place">
-        <div class="rv">
+        <div>
           <span class="kicker">A nova sede</span>
           <h2 class="h2">Onde hoje é concreto, <span class="gray">em breve é tatame.</span></h2>
           <p class="lead" style="margin-top: 18px;">A Checkmat SJP está construindo a sua casa própria: um espaço pensado para o jiu-jitsu infantil e adulto, com a mesma família de sempre.</p>
           <div class="addr new"><svg class="chess-piece" viewBox="0 0 45 45" fill="currentColor" aria-hidden="true"><path d="M21 2h3v4h4v3h-4v4h-3V9h-4V6h4z"/><path d="M14.5 15h16c1.7 0 2.8 1.6 2.3 3.2L29 31H16l-3.8-12.8c-.5-1.6.6-3.2 2.3-3.2z"/><rect x="13" y="32" width="19" height="3" rx="1"/><rect x="10" y="36" width="25" height="5" rx="1.6"/></svg><div><small>Nova sede • a partir de 13/02/2027</small><b>R. Rafael Puchetti, 70 – Jardim Itália</b><span>São José dos Pinhais – PR</span><br><a href="https://www.google.com/maps/search/?api=1&query=R.%20Rafael%20Puchetti%2C%2070%2C%20Jardim%20It%C3%A1lia%2C%20S%C3%A3o%20Jos%C3%A9%20dos%20Pinhais%2C%20PR" target="_blank" rel="noopener">Abrir no mapa ↗</a></div></div>
           <div class="addr"><svg class="chess-piece" viewBox="0 0 45 45" fill="currentColor" aria-hidden="true"><path d="M11 6h5v4h4V6h5v4h4V6h5v9l-3.5 3.2V31l3.5 3.2V35H11v-.8l3.5-3.2V18.2L11 15z"/><rect x="9" y="36" width="27" height="5" rx="1.6"/></svg><div><small>Até a inauguração, treinos normais em</small><b>R. Francisco Dal Negro, 2827</b><span>São José dos Pinhais – PR</span><br><a href="https://wa.me/5541999766868?text=Ol%C3%A1%2C%20Prof.%20Leandro%21%20Quero%20agendar%20uma%20aula%20experimental%20na%20Checkmat%20SJP." target="_blank" rel="noopener">Agendar aula experimental ↗</a></div></div>
         </div>
-        <div class="rv d1">
+        <div>
           <div class="map"><iframe title="Mapa da nova sede da Checkmat SJP" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=R.+Rafael+Puchetti,+70,+Jardim+It%C3%A1lia,+S%C3%A3o+Jos%C3%A9+dos+Pinhais+-+PR&amp;z=16&amp;output=embed"></iframe></div>
           <div class="obra">
             <figure><img src="obra-1.jpg" alt="Obra da nova sede — foto 1" onerror="this.remove()"><figcaption>Foto da obra 1<br>em breve</figcaption></figure>
@@ -440,19 +439,19 @@
   <!-- PROFESSOR -->
   <section class="block" id="professor" style="background: var(--paper-2);">
     <div class="wrap prof">
-      <div class="prof-photo rv"><img src="professor-leandro-japa.jpg" alt="Prof. Leandro Japa de kimono branco e faixa-preta" loading="lazy" width="1066" height="1600"></div>
+      <div class="prof-photo"><img src="professor-leandro-japa.jpg" alt="Prof. Leandro Japa de kimono branco e faixa-preta" loading="lazy" width="1066" height="1600"></div>
       <div>
-        <span class="kicker rv">Quem conduz o treino</span>
-        <h2 class="h2 rv d1">Leandro <span class="gray">“Japa”</span></h2>
-        <div class="prof-years rv d1"><b>25</b><span>anos<small>de tatame</small></span></div>
-        <p class="lead rv d2">Pisou no tatame pela primeira vez aos 15 anos e nunca mais saiu. Faixa-preta da Checkmat, soma títulos estaduais e internacionais e agora abre a própria academia para formar a próxima geração de São José dos Pinhais.</p>
-        <ul class="titles rv d2">
+        <span class="kicker">Quem conduz o treino</span>
+        <h2 class="h2">Leandro <span class="gray">“Japa”</span></h2>
+        <div class="prof-years"><b>25</b><span>anos<small>de tatame</small></span></div>
+        <p class="lead">Pisou no tatame pela primeira vez aos 15 anos e nunca mais saiu. Faixa-preta da Checkmat, soma títulos estaduais e internacionais e agora abre a própria academia para formar a próxima geração de São José dos Pinhais.</p>
+        <ul class="titles">
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 21h8"/><path d="M12 17v4"/><path d="M7 4h10v5a5 5 0 0 1-10 0V4z"/><path d="M17 5h3v2a3 3 0 0 1-3 3"/><path d="M7 5H4v2a3 3 0 0 0 3 3"/></svg>Internacional Open Floripa<small>Campeão</small></li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 21h8"/><path d="M12 17v4"/><path d="M7 4h10v5a5 5 0 0 1-10 0V4z"/><path d="M17 5h3v2a3 3 0 0 1-3 3"/><path d="M7 5H4v2a3 3 0 0 0 3 3"/></svg>Campeonato Paranaense<small>Campeão</small></li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 21h8"/><path d="M12 17v4"/><path d="M7 4h10v5a5 5 0 0 1-10 0V4z"/><path d="M17 5h3v2a3 3 0 0 1-3 3"/><path d="M7 5H4v2a3 3 0 0 0 3 3"/></svg>Hard Combat 4<small>Campeão</small></li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 21h8"/><path d="M12 17v4"/><path d="M7 4h10v5a5 5 0 0 1-10 0V4z"/><path d="M17 5h3v2a3 3 0 0 1-3 3"/><path d="M7 5H4v2a3 3 0 0 0 3 3"/></svg>AFT<small>Campeão</small></li>
         </ul>
-        <div class="lineage rv d3" aria-label="Linhagem">
+        <div class="lineage" aria-label="Linhagem">
           <span>Rolls Gracie</span><em>→</em><span>Romero “Jacaré”</span><em>→</em><span>Léo Vieira</span><span>Rico Vieira</span><span>Sebastian Lalli</span><em>→</em><span class="me">Leandro Japa</span>
         </div>
       </div>
@@ -463,18 +462,18 @@
   <section class="block enroll" id="prematricula">
     <div class="wrap enroll-grid">
       <div>
-        <span class="kicker rv">Pré-matrícula</span>
-        <h2 class="h2 rv d1">Sua próxima jogada <span class="gray">em 3 lances.</span></h2>
+        <span class="kicker">Pré-matrícula</span>
+        <h2 class="h2">Sua próxima jogada <span class="gray">em 3 lances.</span></h2>
         <div class="moves">
-          <div class="move rv"><i>1</i><div><b>Preencha o formulário</b><span>Leva menos de um minuto. Sem compromisso.</span></div></div>
-          <div class="move rv d1"><i>2</i><div><b>O professor te chama no WhatsApp</b><span>Para confirmar a turma, o horário e tirar dúvidas.</span></div></div>
-          <div class="move rv d2"><i>#</i><div><b>Xeque-mate: comece na inauguração</b><span>Matrícula isenta, 50% off no 1º mês e 30% off no kimono.</span></div></div>
+          <div class="move"><i>1</i><div><b>Preencha o formulário</b><span>Leva menos de um minuto. Sem compromisso.</span></div></div>
+          <div class="move"><i>2</i><div><b>O professor te chama no WhatsApp</b><span>Para confirmar a turma, o horário e tirar dúvidas.</span></div></div>
+          <div class="move"><i>#</i><div><b>Xeque-mate: comece na inauguração</b><span>Matrícula isenta, 50% off no 1º mês e 30% off no kimono.</span></div></div>
         </div>
       </div>
-      <div class="form-card rv d1">
+      <div class="form-card">
         <form id="pmForm" novalidate>
-          <h3>Garantir minha vaga</h3>
-          <p class="sub">Seus dados vão direto para o WhatsApp do Prof. Leandro Japa.</p>
+          <h3>Pré-matrícula</h3>
+          <p class="sub">Ao enviar, o WhatsApp abre com seus dados prontos para o Prof. Leandro Japa.</p>
           <div class="f"><label for="pmNome">Nome do responsável</label><input id="pmNome" name="nome" type="text" autocomplete="name" placeholder="Seu nome"></div>
           <div class="f"><label for="pmWhats">WhatsApp</label><input id="pmWhats" name="whats" type="tel" inputmode="tel" autocomplete="tel" placeholder="(41) 9 0000-0000"></div>
           <div class="f2">
@@ -483,13 +482,13 @@
           </div>
           <label class="lgpd"><input id="pmLgpd" type="checkbox"><span>Autorizo o uso dos meus dados apenas para contato sobre a pré-matrícula, conforme a LGPD.</span></label>
           <p class="msg-err" id="pmErr" role="alert"></p>
-          <button class="btn btn-red" type="submit">Enviar pré-matrícula <span class="arr">→</span></button>
-          <p class="fine">Ao enviar, o WhatsApp abre com a mensagem pronta.</p>
+          <button class="btn btn-red" type="submit">Enviar pré-matrícula</button>
+          <p class="fine">Seus dados são usados apenas para o contato sobre a pré-matrícula.</p>
         </form>
         <div class="ok" id="pmOk" role="status">
           <img src="logo-checkmat-icone.png" alt="">
-          <h3>Xeque-mate!<br>Vaga garantida.</h3>
-          <p>O professor vai te chamar no WhatsApp em breve. OSS!</p>
+          <h3>Xeque-mate!<br>Pré-matrícula enviada.</h3>
+          <p>Confira o WhatsApp que abriu e envie a mensagem. O Prof. Leandro confirma sua turma e horário por lá. OSS!</p>
           <button class="btn btn-line" type="button" id="pmBack">Voltar ao formulário</button>
         </div>
       </div>
@@ -499,8 +498,8 @@
   <!-- DÚVIDAS -->
   <section class="block" id="duvidas">
     <div class="wrap">
-      <div class="sec-head"><div class="rv"><span class="kicker">Dúvidas</span><h2 class="h2">Antes da <span class="gray">inauguração.</span></h2></div></div>
-      <div class="faq rv d1">
+      <div class="sec-head"><div><span class="kicker">Dúvidas</span><h2 class="h2">Antes da <span class="gray">inauguração.</span></h2></div></div>
+      <div class="faq">
         <details open><summary>Quando a nova sede vai abrir?<i>+</i></summary><p>A inauguração está marcada para sábado, 13 de fevereiro de 2027, às 9h, na R. Rafael Puchetti, 70, no Jardim Itália, em São José dos Pinhais.</p></details>
         <details><summary>Onde eu treino até a inauguração?<i>+</i></summary><p>Os treinos continuam normalmente na R. Francisco Dal Negro, 2827. Dá para agendar uma aula experimental pelo WhatsApp e começar antes da mudança.</p></details>
         <details><summary>O que eu ganho fazendo a pré-matrícula?<i>+</i></summary><p>Matrícula isenta, 50% de desconto no primeiro mês e 30% de desconto no kimono. Os pré-matriculados também recebem a grade de horários da nova sede antes de todo mundo.</p></details>
@@ -535,13 +534,6 @@
 
 <script>
 (function () {
-  // ---- entrada suave
-  var els = document.querySelectorAll('.rv');
-  if ('IntersectionObserver' in window) {
-    var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }); }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
-    els.forEach(function (el) { io.observe(el); });
-  } else { els.forEach(function (el) { el.classList.add('in'); }); }
-
   // ---- relógio de xadrez (13/02/2027 09:00, Brasília)
   var alvo = new Date('2027-02-13T09:00:00-03:00').getTime();
   var clocks = document.querySelectorAll('[data-countdown]');
@@ -566,7 +558,7 @@
     cur = i;
     sqs.forEach(function (s, j) { s.classList.toggle('on', j === i); s.setAttribute('aria-selected', j === i ? 'true' : 'false'); });
     steps.forEach(function (s, j) { s.className = j < i ? 'on' : (j === i ? 'now' : ''); });
-    document.getElementById('biPiece').textContent = 'Lance ' + (i + 1) + ' • ' + P[i].piece + ' no tabuleiro';
+    document.getElementById('biPiece').textContent = 'Lance ' + (i + 1) + ': ' + P[i].piece.toLowerCase() + ' no tabuleiro';
     document.getElementById('biConcept').textContent = P[i].concept;
     document.getElementById('biDesc').textContent = P[i].desc;
     txt.classList.remove('fade-swap'); void txt.offsetWidth; txt.classList.add('fade-swap');
@@ -591,8 +583,8 @@
     e.preventDefault();
     var nome = form.nome.value.trim(), whats = form.whats.value.trim();
     form.nome.classList.toggle('err', !nome); form.whats.classList.toggle('err', !whats);
-    if (!nome || !whats) { err.textContent = 'Preencha nome e WhatsApp para garantir a vaga.'; return; }
-    if (!document.getElementById('pmLgpd').checked) { err.textContent = 'Marque a autorização de uso dos dados para continuar.'; return; }
+    if (!nome || !whats) { err.textContent = 'Preencha seu nome e WhatsApp para enviar a pré-matrícula.'; return; }
+    if (!document.getElementById('pmLgpd').checked) { err.textContent = 'Marque a autorização da LGPD para enviar a pré-matrícula.'; return; }
     err.textContent = '';
     var idade = form.idade.value.trim();
     var msg = 'Olá! Quero fazer a pré-matrícula na nova sede da Checkmat SJP.\nNome: ' + nome + '\nWhatsApp: ' + whats + '\nTurma: ' + form.turma.value + (idade ? '\nIdade do aluno: ' + idade : '');
