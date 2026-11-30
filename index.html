@@ -4284,7 +4284,7 @@
     .brand-mark span { font-family: var(--font-mono); font-weight: 600; font-size: 12px; letter-spacing: 0.22em; padding: 4px 7px; border: 1px solid rgba(255, 255, 255, 0.45); border-radius: 4px; }
     .belt-bar { display: inline-block; width: 18px; height: 7px; background: #D7262E; border-radius: 1px; margin: 0 2px; box-shadow: 0 0 10px rgba(215, 38, 46, 0.55); vertical-align: middle; }
 
-    .lineage { margin-top: 34px; display: flex; flex-direction: column; align-items: center; gap: 0; }
+    .lineage { margin-top: 34px; align-self: stretch; width: 100%; max-width: none !important; display: flex; flex-direction: column; align-items: center; gap: 0; }
     .lineage-node { font-family: var(--font-hero-sans); font-weight: 800; text-transform: uppercase; letter-spacing: -0.01em; text-align: center; line-height: 1.05;
       background: rgba(255, 255, 255, 0.04); border: 1px solid rgba(255, 255, 255, 0.22); color: var(--text-primary); padding: 11px 18px; border-radius: 6px; font-size: 15px; min-width: 150px; }
     .lineage-node small { display: block; font-family: var(--font-mono); font-weight: 500; font-size: 10px; letter-spacing: 0.16em; color: var(--text-muted); margin-top: 5px; }
@@ -4344,7 +4344,7 @@
     /* ===== LOCALIZAÇÃO ===== */
     .location-section { position: relative; padding: clamp(88px, 11vw, 140px) 0; background: var(--bg-void); overflow: hidden; }
     .location-grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: clamp(20px, 3vw, 36px); align-items: stretch; }
-    .loc-cards { display: grid; gap: 12px; align-content: start; }
+    .loc-cards { display: grid; gap: 12px; align-content: center; }
     .loc-card { position: relative; border: 1px solid var(--border-hairline); border-radius: 18px; padding: 24px; background: linear-gradient(180deg, rgba(255,255,255,0.045), rgba(255,255,255,0.01)); overflow: hidden; }
     .loc-card.main { border-color: rgba(255,255,255,0.32); }
     .loc-card::after { content: ""; position: absolute; right: 0; top: 0; width: 48px; height: 48px; opacity: .08; background: repeating-conic-gradient(#fff 0 25%, transparent 0 50%) 0 0 / 24px 24px; }
@@ -5562,15 +5562,6 @@
             <div class="loc-actions">
               <a href="https://www.google.com/maps/dir/?api=1&destination=R.%20Francisco%20Dal%20Negro%2C%202827%20-%20S%C3%A3o%20Jos%C3%A9%20dos%20Pinhais%20-%20PR" target="_blank" rel="noopener" class="glow-btn glow-btn-hero"><span>Como chegar</span><span class="glow-btn-arrow" aria-hidden="true">→</span></a>
               <a href="https://www.google.com/maps/search/?api=1&query=R.%20Francisco%20Dal%20Negro%2C%202827%20-%20S%C3%A3o%20Jos%C3%A9%20dos%20Pinhais%20-%20PR" target="_blank" rel="noopener" class="loc-link">Abrir no Google Maps ↗</a>
-            </div>
-          </div>
-          <div class="loc-card">
-            <div class="loc-head"><svg class="chess-piece" viewBox="0 0 45 45" fill="currentColor" aria-hidden="true"><path d="M21 2h3v4h4v3h-4v4h-3V9h-4V6h4z"/><path d="M14.5 15h16c1.7 0 2.8 1.6 2.3 3.2L29 31H16l-3.8-12.8c-.5-1.6.6-3.2 2.3-3.2z"/><rect x="13" y="32" width="19" height="3" rx="1"/><rect x="10" y="36" width="25" height="5" rx="1.6"/></svg><span class="loc-tag">Nova sede própria <span class="loc-badge">13/02/2027</span></span></div>
-            <h3>R. Rafael Puchetti, 70 – Jardim Itália</h3>
-            <p>São José dos Pinhais – PR. A partir da inauguração, os treinos passam para a nossa casa nova.</p>
-            <div class="loc-actions">
-              <a href="inauguracao/" class="loc-link">Conhecer a nova sede →</a>
-              <a href="https://www.google.com/maps/search/?api=1&query=R.%20Rafael%20Puchetti%2C%2070%20-%20Jardim%20It%C3%A1lia%2C%20S%C3%A3o%20Jos%C3%A9%20dos%20Pinhais%20-%20PR" target="_blank" rel="noopener" class="loc-link">Ver no mapa ↗</a>
             </div>
           </div>
         </div>
