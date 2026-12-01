@@ -20,6 +20,11 @@ A pasta [`inauguracao/`](inauguracao/) é o site de pré-lançamento da sede pr�
 - Endereço publicado: `https://<usuario>.github.io/<repositorio>/inauguracao/`
 - Fotos da obra: os três quadros da seção “A nova sede” estão reservados. Envie as fotos para colocá-las no lugar (sem foto, a página não pede arquivo inexistente).
 
+## Páginas legais
+- [`privacidade/`](privacidade/) — Política de privacidade (LGPD). Contato: checkmatsjp@gmail.com.
+- [`termos/`](termos/) — Termos de uso: matrícula, pré-matrícula, cancelamento, reembolso (CDC) e foro de São José dos Pinhais – PR.
+- Os links ficam no rodapé de todas as páginas.
+
 ## Antes de divulgar
 - **Fotos de modelo:** os arquivos `foto-checkmat-1` a `foto-checkmat-8` são provisórios. Substitua por fotos da equipe mantendo os mesmos nomes.
 - **Vídeos:** envie `video-1.mp4` a `video-4.mp4` (verticais, curtos). No `index.html`, cada vídeo está como `data-src="video-N.mp4"` para não gerar erro 404 enquanto o arquivo não existe; ao subir o vídeo, troque `data-src` por `src`.
