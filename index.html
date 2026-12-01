@@ -3,25 +3,25 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Checkmat SJP | Jiu-Jitsu em São José dos Pinhais – Prof. Leandro Japa</title>
+  <title>Academia de Jiu-Jitsu em São José dos Pinhais | Checkmat SJP</title>
   <meta name="description" content="Jiu-Jitsu em São José dos Pinhais (PR) na Checkmat SJP com o Prof. Leandro Japa. Turmas adulto, kimono, no-gi e kids. Agende sua aula experimental." />
   <meta name="robots" content="index, follow, max-image-preview:large" />
   <meta name="author" content="Checkmat SJP — Jiu-Jitsu Team" />
   <meta name="geo.region" content="BR-PR" />
   <meta name="geo.placename" content="São José dos Pinhais" />
   <meta name="theme-color" content="#050505" />
-  <link rel="preload" as="image" href="professor-leandro-japa.jpg" fetchpriority="high" />
+  <link rel="preload" as="image" href="professor-leandro-japa-800.webp" imagesrcset="professor-leandro-japa-480.webp 480w, professor-leandro-japa-800.webp 800w, professor-leandro-japa-1066.webp 1066w" imagesizes="(max-width: 900px) 100vw, 72vw" fetchpriority="high" />
 
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="pt_BR" />
   <meta property="og:site_name" content="Checkmat SJP — Jiu-Jitsu Team" />
-  <meta property="og:title" content="Checkmat SJP | Jiu-Jitsu em São José dos Pinhais – Prof. Leandro Japa" />
+  <meta property="og:title" content="Academia de Jiu-Jitsu em São José dos Pinhais | Checkmat SJP" />
   <meta property="og:description" content="Jiu-Jitsu em São José dos Pinhais (PR) na Checkmat SJP com o Prof. Leandro Japa. Turmas adulto, kimono, no-gi e kids. Agende sua aula experimental." />
   <meta property="og:url" content="https://checkmatsjp.com.br/" />
   <meta property="og:image" content="https://checkmatsjp.com.br/professor-leandro-japa.jpg" />
   <link rel="canonical" href="https://checkmatsjp.com.br/" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Checkmat SJP | Jiu-Jitsu em São José dos Pinhais – Prof. Leandro Japa" />
+  <meta name="twitter:title" content="Academia de Jiu-Jitsu em São José dos Pinhais | Checkmat SJP" />
   <meta name="twitter:description" content="Jiu-Jitsu em São José dos Pinhais (PR) na Checkmat SJP com o Prof. Leandro Japa. Turmas adulto, kimono, no-gi e kids. Agende sua aula experimental." />
 
   <link rel="icon" type="image/png" href="logo-checkmat-icone.png" />
@@ -105,9 +105,8 @@
   </script>
 
   <!-- Tipografia: Inter (fonte única) -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="preload" href="fonts/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin />
+  <style>@font-face{font-family:'Inter';font-style:normal;font-weight:100 900;font-display:swap;src:url(fonts/inter-latin-var.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}</style>
 
   <style>
 
@@ -4365,6 +4364,12 @@
     .loc-map-label { position: absolute; left: 14px; bottom: 14px; z-index: 2; display: flex; align-items: center; gap: 10px; padding: 10px 14px; border-radius: 12px; background: rgba(5,5,5,.82); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); border: 1px solid rgba(255,255,255,.14); font-size: 13px; font-weight: 600; pointer-events: none; }
     .loc-map-label img { width: 22px; height: 22px; }
     @media (max-width: 900px) { .location-grid { grid-template-columns: 1fr; } .loc-map { min-height: 320px; } }
+
+    /* áreas de toque dos pontinhos do carrossel (44 × 44 px, 8 px entre eles) */
+    .reels-dots { gap: 8px; }
+    .reel-dot, .reel-dot.is-active { position: relative; width: 44px; height: 44px; background: transparent; box-shadow: none; display: inline-flex; align-items: center; justify-content: center; }
+    .reel-dot::before { content: ""; width: 8px; height: 8px; border-radius: 9999px; background: rgba(255, 255, 255, 0.20); transition: width 0.28s var(--ease-spring), background-color 0.25s ease, box-shadow 0.25s ease; }
+    .reel-dot.is-active::before { width: 24px; background: var(--accent-ember); box-shadow: 0 0 10px rgba(255, 255, 255, 0.6); }
   </style>
 </head>
 <body>
@@ -4374,7 +4379,7 @@
   <!-- NAVBAR FLUTUANTE TUBELIGHT (21st.dev) -->
   <header class="navbar" id="navbar">
     <a href="#" class="brand-mark">
-      <img class="brand-logo" src="logo-checkmat-icone.png" width="34" height="34" alt="" />
+      <img class="brand-logo" src="logo-checkmat-icone-96.png" width="34" height="34" alt="" />
       Checkmat <span>SJP</span>
     </a>
 
@@ -4408,13 +4413,13 @@
 
     <div class="hero-bg-media">
       <img
-        src="professor-leandro-japa.jpg"
+        src="professor-leandro-japa-800.webp"
+        srcset="professor-leandro-japa-480.webp 480w, professor-leandro-japa-800.webp 800w, professor-leandro-japa-1066.webp 1066w"
+        sizes="(max-width: 900px) 100vw, 72vw"
         width="1066"
         height="1600"
-        onerror="this.onerror=null;this.src='foto-checkmat-1.webp';"
         alt="Professor Leandro Japa, faixa-preta de Jiu-Jitsu da Checkmat SJP em São José dos Pinhais"
         fetchpriority="high"
-        decoding="async"
       />
     </div>
     <div class="hero-editorial-gradient" aria-hidden="true"></div>
@@ -4873,12 +4878,12 @@
         <article class="reel-card is-paused" tabindex="0" role="button" aria-label="Reproduzir ou pausar vídeo: Turma Kids">
           <video
             class="reel-video"
-            src="video-1.mp4"
-            poster="foto-checkmat-6.webp"
+            data-src="video-1.mp4"
+            data-poster="foto-checkmat-6.webp"
             muted
             loop
             playsinline
-            preload="metadata"
+            preload="none"
           ></video>
           <div class="reel-shade" aria-hidden="true"></div>
           <div class="reel-top">
@@ -4904,12 +4909,12 @@
         <article class="reel-card is-paused" tabindex="0" role="button" aria-label="Reproduzir ou pausar vídeo: Rola Técnico">
           <video
             class="reel-video"
-            src="video-2.mp4"
-            poster="foto-checkmat-7.webp"
+            data-src="video-2.mp4"
+            data-poster="foto-checkmat-7.webp"
             muted
             loop
             playsinline
-            preload="metadata"
+            preload="none"
           ></video>
           <div class="reel-shade" aria-hidden="true"></div>
           <div class="reel-top">
@@ -4935,12 +4940,12 @@
         <article class="reel-card is-paused" tabindex="0" role="button" aria-label="Reproduzir ou pausar vídeo: Correção Técnica">
           <video
             class="reel-video"
-            src="video-3.mp4"
-            poster="foto-checkmat-8.webp"
+            data-src="video-3.mp4"
+            data-poster="foto-checkmat-8.webp"
             muted
             loop
             playsinline
-            preload="metadata"
+            preload="none"
           ></video>
           <div class="reel-shade" aria-hidden="true"></div>
           <div class="reel-top">
@@ -4966,12 +4971,12 @@
         <article class="reel-card is-paused" tabindex="0" role="button" aria-label="Reproduzir ou pausar vídeo: Rumo ao Pódio">
           <video
             class="reel-video"
-            src="video-4.mp4"
-            poster="foto-checkmat-5.jpg"
+            data-src="video-4.mp4"
+            data-poster="foto-checkmat-5.jpg"
             muted
             loop
             playsinline
-            preload="metadata"
+            preload="none"
           ></video>
           <div class="reel-shade" aria-hidden="true"></div>
           <div class="reel-top">
@@ -5569,7 +5574,7 @@
         </div>
         <div class="loc-map reveal">
           <iframe title="Mapa: Checkmat SJP, R. Francisco Dal Negro, 2827, São José dos Pinhais" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=R.%20Francisco%20Dal%20Negro%2C%202827%20-%20S%C3%A3o%20Jos%C3%A9%20dos%20Pinhais%20-%20PR&amp;z=16&amp;output=embed"></iframe>
-          <div class="loc-map-label"><img src="logo-checkmat-icone.png" alt="" width="22" height="22" />Checkmat SJP • R. Francisco Dal Negro, 2827</div>
+          <div class="loc-map-label"><img src="logo-checkmat-icone-96.png" alt="" width="22" height="22" />Checkmat SJP • R. Francisco Dal Negro, 2827</div>
         </div>
       </div>
     </div>
@@ -5679,7 +5684,7 @@
   <!-- FOOTER -->
   <footer>
     <div class="container footer-inner">
-      <span class="footer-seal"><img src="logo-checkmat-icone.png" alt="" width="22" height="22" /> © 2026 Checkmat SJP — Jiu-Jitsu Team • Prof. Leandro Japa — São José dos Pinhais, PR.</span>
+      <span class="footer-seal"><img src="logo-checkmat-icone-96.png" alt="" width="22" height="22" /> © 2026 Checkmat SJP — Jiu-Jitsu Team • Prof. Leandro Japa — São José dos Pinhais, PR.</span>
       <div class="footer-links">
         <a href="https://instagram.com/checkmatsaojosedospinhais" target="_blank" rel="noopener">@checkmatsaojosedospinhais</a>
         <a href="https://wa.me/5541999766868?text=Ol%C3%A1%2C%20Prof.%20Leandro%21%20Vi%20o%20site%20da%20Checkmat%20SJP%20e%20gostaria%20de%20agendar%20uma%20aula%20experimental." target="_blank" rel="noopener">WhatsApp</a>
@@ -5692,8 +5697,14 @@
   <!-- Lenis Smooth Scroll (bundle local 22KB, zero dependência de build) -->
   <script src="lenis.min.js"></script>
   <script>
+    // Começa efeitos decorativos só depois que a página carregou e o navegador ficou livre
+    const __afterFirstPaint = (fn) => {
+      const go = () => ('requestIdleCallback' in window ? requestIdleCallback(() => fn(), { timeout: 1200 }) : setTimeout(fn, 200));
+      if (document.readyState === 'complete') go(); else window.addEventListener('load', go, { once: true });
+    };
+
     // 1. WebGL Ember Shader Background
-    (function initShader() {
+    __afterFirstPaint(function initShader() {
       const canvas = document.getElementById('shaderCanvas');
       if (!canvas) return;
       const gl = canvas.getContext('webgl');
@@ -5850,7 +5861,7 @@
         window.addEventListener('resize', () => render(start));
       }
       requestAnimationFrame(render);
-    })();
+    });
 
     const reducedMotionMql = window.matchMedia('(prefers-reduced-motion: reduce)');
     let prefersReducedMotion = reducedMotionMql.matches;
@@ -6115,7 +6126,7 @@
         }
       }, { signal });
 
-      mountLenis();
+      __afterFirstPaint(mountLenis);
       window.__checkmatSmoothScroll = api;
       return api;
     })(SMOOTH_SCROLL_CONFIG);
@@ -7716,7 +7727,7 @@
     });
 
     // 11. Auralis WebGL Ambient Background (@amanshakya307 / 21st.dev — Simplex Noise + Glow + Vignette + Film Grain)
-    (function initAuralisBackgrounds() {
+    __afterFirstPaint(function initAuralisBackgrounds() {
       const wrappers = Array.from(document.querySelectorAll('.auralis-bg[data-auralis]'));
       if (!wrappers.length) return;
 
@@ -7979,7 +7990,7 @@
           if (!reducedMotionMql.matches && inst.visible) inst.schedule();
         });
       });
-    })();
+    });
   </script>
 
   <script>
@@ -8040,6 +8051,17 @@
     } else {
       panels.forEach(function (p) { p.classList.add('in-view'); });
     }
+  })();
+  </script>
+  <script>
+  (function () {
+    var vids = document.querySelectorAll('video[data-poster]');
+    function show(v) { v.poster = v.getAttribute('data-poster'); v.removeAttribute('data-poster'); }
+    if (!('IntersectionObserver' in window)) { vids.forEach(show); return; }
+    var sec = document.getElementById('videos');
+    if (!sec) { vids.forEach(show); return; }
+    var io = new IntersectionObserver(function (es) { if (es[0].isIntersecting) { vids.forEach(show); io.disconnect(); } }, { rootMargin: '800px 0px' });
+    io.observe(sec);
   })();
   </script>
 </body>
