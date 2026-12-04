@@ -4272,26 +4272,29 @@
 
     /* GALERIA KIDS (fotos reais da turma) */
     .kids-gallery-section { position: relative; padding: clamp(68px, 8.5vw, 112px) 0; border-bottom: 1px solid var(--border-hairline); background: radial-gradient(ellipse 60% 40% at 50% 0%, rgba(255,255,255,0.06) 0%, transparent 70%), var(--bg-void); }
-    .kids-masonry { columns: 4 240px; column-gap: 12px; }
-    .kids-tile { position: relative; display: block; width: 100%; margin: 0 0 12px; padding: 0; border: 1px solid var(--border-hairline); border-radius: 14px; overflow: hidden; background: #0b0b0e; cursor: zoom-in; break-inside: avoid; transition: border-color .3s, transform .35s var(--ease-out); }
-    .kids-tile img { display: block; width: 100%; height: auto; transition: transform .6s var(--ease-out), filter .35s ease; filter: saturate(.96) contrast(1.03); }
-    .kids-tile:hover, .kids-tile:focus-visible { border-color: rgba(255,255,255,0.5); transform: translateY(-3px); }
-    .kids-tile:hover img { transform: scale(1.035); filter: saturate(1.05) contrast(1.05); }
-    .kids-tile:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
-    .kids-tile.is-extra { display: none; }
-    .kids-masonry.show-all .kids-tile.is-extra { display: block; animation: kidsTileIn .5s var(--ease-out) both; }
-    @keyframes kidsTileIn { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
-    .kids-gallery-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 28px; }
+    /* Carrossel automático: a faixa passa sozinha, em loop infinito */
+    .kids-marquee { --kids-h: 320px; position: relative; overflow: hidden; padding: 6px 0; -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 6%, #000 94%, transparent 100%); mask-image: linear-gradient(90deg, transparent 0, #000 6%, #000 94%, transparent 100%); }
+    .kids-track { display: flex; gap: 14px; width: max-content; animation: kidsMarquee 90s linear infinite; }
+    .kids-marquee:hover .kids-track { animation-play-state: paused; }
+    @keyframes kidsMarquee { from { transform: translateX(0); } to { transform: translateX(calc(-50% - 7px)); } }
+    .kids-tile { flex: 0 0 auto; height: var(--kids-h); padding: 0; border: 1px solid var(--border-hairline); border-radius: 14px; overflow: hidden; background: #0b0b0e; cursor: zoom-in; transition: border-color .3s; }
+    .kids-tile img { display: block; height: 100%; width: auto; filter: saturate(.96) contrast(1.03); transition: transform .6s var(--ease-out); }
+    .kids-tile:hover { border-color: rgba(255,255,255,0.5); }
+    .kids-tile:hover img { transform: scale(1.03); }
+    .kids-tile:focus-visible { outline: 2px solid #fff; outline-offset: -2px; }
+    .kids-gallery-actions { display: flex; justify-content: center; margin-top: 28px; }
     .kids-gallery-actions .btn-card-outline { width: auto; padding-inline: 28px; }
     @media (max-width: 640px) {
       .kids-gallery-section { padding: 54px 0; }
-      .kids-masonry { columns: 2; column-gap: 8px; }
-      .kids-tile { margin-bottom: 8px; border-radius: 10px; }
+      .kids-marquee { --kids-h: 210px; }
+      .kids-track { gap: 10px; animation-duration: 70s; }
+      @keyframes kidsMarquee { from { transform: translateX(0); } to { transform: translateX(calc(-50% - 5px)); } }
+      .kids-tile { border-radius: 10px; }
       .kids-gallery-actions .btn-card-outline { width: 100%; }
     }
     @media (prefers-reduced-motion: reduce) {
-      .kids-tile, .kids-tile img { transition: none; }
-      .kids-masonry.show-all .kids-tile.is-extra { animation: none; }
+      .kids-track { animation: none; }
+      .kids-marquee { overflow-x: auto; }
     }
     .belts-foot { margin-top: 22px; font-size: 13px; color: var(--text-muted); display: flex; gap: 10px; align-items: center; }
     .belts-foot .chess-piece { width: 18px; height: 18px; color: var(--accent-ember); flex-shrink: 0; }
@@ -4897,27 +4900,35 @@
           Coordenação, respeito e muita diversão: registros reais das aulas da turma kids na Checkmat SJP. Toque em uma foto para ampliar.
         </p>
       </div>
+    </div>
 
-      <div class="kids-masonry reveal" id="kidsMasonry">
+    <div class="kids-marquee reveal" aria-label="Fotos da turma kids passando automaticamente">
+      <div class="kids-track" id="kidsTrack">
         <button type="button" class="kids-tile" data-full="kids/kids-85.webp"><img src="kids/kids-85-t.webp" width="560" height="374" alt="Turma kids reunida com os professores no tatame da Checkmat SJP" loading="lazy" decoding="async" /></button>
         <button type="button" class="kids-tile" data-full="kids/kids-02.webp"><img src="kids/kids-02-t.webp" width="560" height="838" alt="Duas alunas da turma kids trabalhando pegada em pé" loading="lazy" decoding="async" /></button>
         <button type="button" class="kids-tile" data-full="kids/kids-35.webp"><img src="kids/kids-35-t.webp" width="560" height="448" alt="Aluna da turma kids sentada no tatame sorrindo" loading="lazy" decoding="async" /></button>
-        <button type="button" class="kids-tile" data-full="kids/kids-76.webp"><img src="kids/kids-76-t.webp" width="560" height="840" alt="Professor orientando duas alunas da turma kids" loading="lazy" decoding="async" /></button>
         <button type="button" class="kids-tile" data-full="kids/kids-04.webp"><img src="kids/kids-04-t.webp" width="560" height="374" alt="Alunas da turma kids treinando no chão" loading="lazy" decoding="async" /></button>
-        <button type="button" class="kids-tile" data-full="kids/kids-15.webp"><img src="kids/kids-15-t.webp" width="560" height="838" alt="Aluno da turma kids em treino de solo" loading="lazy" decoding="async" /></button>
+        <button type="button" class="kids-tile" data-full="kids/kids-76.webp"><img src="kids/kids-76-t.webp" width="560" height="840" alt="Professor orientando duas alunas da turma kids" loading="lazy" decoding="async" /></button>
         <button type="button" class="kids-tile" data-full="kids/kids-77.webp"><img src="kids/kids-77-t.webp" width="560" height="374" alt="Aluna da turma kids fazendo sinal de paz e sorrindo" loading="lazy" decoding="async" /></button>
-        <button type="button" class="kids-tile" data-full="kids/kids-54.webp"><img src="kids/kids-54-t.webp" width="560" height="838" alt="Alunas da turma kids treinando pegada" loading="lazy" decoding="async" /></button>
+        <button type="button" class="kids-tile" data-full="kids/kids-15.webp"><img src="kids/kids-15-t.webp" width="560" height="838" alt="Aluno da turma kids em treino de solo" loading="lazy" decoding="async" /></button>
         <button type="button" class="kids-tile" data-full="kids/kids-38.webp"><img src="kids/kids-38-t.webp" width="560" height="374" alt="Alunos de kimono branco treinando no chão" loading="lazy" decoding="async" /></button>
+        <button type="button" class="kids-tile" data-full="kids/kids-54.webp"><img src="kids/kids-54-t.webp" width="560" height="838" alt="Alunas da turma kids treinando pegada" loading="lazy" decoding="async" /></button>
         <button type="button" class="kids-tile" data-full="kids/kids-06.webp"><img src="kids/kids-06-t.webp" width="560" height="374" alt="Duas alunas da turma kids em pé disputando a pegada" loading="lazy" decoding="async" /></button>
+        <button type="button" class="kids-tile" data-full="kids/kids-36.webp"><img src="kids/kids-36-t.webp" width="560" height="374" alt="Alunos da turma kids sentados no tatame sorrindo" loading="lazy" decoding="async" /></button>
+        <button type="button" class="kids-tile" data-full="kids/kids-43.webp"><img src="kids/kids-43-t.webp" width="560" height="838" alt="Professor ajustando o kimono de uma aluna da turma kids" loading="lazy" decoding="async" /></button>
         <button type="button" class="kids-tile" data-full="kids/kids-62.webp"><img src="kids/kids-62-t.webp" width="560" height="374" alt="Aluna da turma kids controlando o parceiro no chão" loading="lazy" decoding="async" /></button>
+        <button type="button" class="kids-tile" data-full="kids/kids-28.webp"><img src="kids/kids-28-t.webp" width="560" height="448" alt="Professor demonstrando técnica para um aluno da turma kids" loading="lazy" decoding="async" /></button>
+        <button type="button" class="kids-tile" data-full="kids/kids-46.webp"><img src="kids/kids-46-t.webp" width="560" height="448" alt="Alunos da turma kids treinando no chão" loading="lazy" decoding="async" /></button>
+        <button type="button" class="kids-tile" data-full="kids/kids-33.webp"><img src="kids/kids-33-t.webp" width="560" height="838" alt="Professor ajudando uma aluna da turma kids" loading="lazy" decoding="async" /></button>
+        <button type="button" class="kids-tile" data-full="kids/kids-64.webp"><img src="kids/kids-64-t.webp" width="560" height="374" alt="Aluna da turma kids sorrindo durante o treino" loading="lazy" decoding="async" /></button>
+        <button type="button" class="kids-tile" data-full="kids/kids-21.webp"><img src="kids/kids-21-t.webp" width="560" height="374" alt="Professor orientando alunos da turma kids" loading="lazy" decoding="async" /></button>
+        <button type="button" class="kids-tile" data-full="kids/kids-31.webp"><img src="kids/kids-31-t.webp" width="560" height="560" alt="Aluna da turma kids treinando queda com o professor" loading="lazy" decoding="async" /></button>
         <button type="button" class="kids-tile" data-full="kids/kids-78.webp"><img src="kids/kids-78-t.webp" width="560" height="374" alt="Aluno da turma kids sorrindo durante a aula" loading="lazy" decoding="async" /></button>
       </div>
+    </div>
 
+    <div class="container">
       <div class="kids-gallery-actions">
-        <button type="button" class="btn-card-outline" id="kidsShowAll" aria-controls="kidsMasonry" aria-expanded="false">
-          <span>Ver todas as fotos</span>
-          <span class="cta-arrow" aria-hidden="true">↓</span>
-        </button>
         <a
           href="https://wa.me/5541999766868?text=Ol%C3%A1%2C%20Prof.%20Leandro%21%20Vim%20pelo%20site%20e%20gostaria%20de%20consultar%20os%20hor%C3%A1rios%20da%20turma%20kids%20na%20Checkmat%20SJP."
           target="_blank"
@@ -6821,48 +6832,20 @@
       });
     });
 
-    // GALERIA KIDS: monta as fotos extras e liga ao lightbox
-    const kidsMasonry = document.getElementById('kidsMasonry');
-    const kidsShowAll = document.getElementById('kidsShowAll');
-    if (kidsMasonry) {
-      const kidsTall = { 2: 838, 5: 700, 7: 700, 15: 838, 33: 838, 43: 838, 48: 686, 51: 932, 54: 838, 56: 838, 61: 838, 70: 838, 72: 896, 76: 840 };
-      const kidsMid = [1, 10, 16, 23, 26, 28, 30, 34, 35, 46, 52, 53, 55];
-      const shown = new Set(Array.from(kidsMasonry.querySelectorAll('.kids-tile')).map((t) => t.dataset.full));
-      const frag = document.createDocumentFragment();
-      for (let i = 1; i <= 85; i++) {
-        const id = String(i).padStart(2, '0');
-        const full = `kids/kids-${id}.webp`;
-        if (shown.has(full)) continue;
-        const h = kidsTall[i] || (i === 27 || i === 31 ? 560 : (i === 49 || i === 50 ? 406 : (kidsMid.includes(i) ? 448 : 374)));
-        const btn = document.createElement('button');
-        btn.type = 'button';
-        btn.className = 'kids-tile is-extra';
-        btn.dataset.full = full;
-        btn.innerHTML = `<img src="kids/kids-${id}-t.webp" width="560" height="${h}" alt="Aula da turma kids na Checkmat SJP — foto ${id}" loading="lazy" decoding="async" />`;
-        frag.appendChild(btn);
-      }
-      kidsMasonry.appendChild(frag);
-
-      const kidsTiles = Array.from(kidsMasonry.querySelectorAll('.kids-tile'));
-      const visibleKidsTiles = () => kidsTiles.filter((t) => t.offsetParent !== null);
+    // GALERIA KIDS: carrossel automático em loop + ampliar no lightbox
+    const kidsTrack = document.getElementById('kidsTrack');
+    if (kidsTrack) {
+      const kidsTiles = Array.from(kidsTrack.querySelectorAll('.kids-tile'));
+      // Duplica a faixa para o loop ficar contínuo (cópias escondidas de leitores de tela)
       kidsTiles.forEach((tile) => {
-        tile.addEventListener('click', () => openLightbox(tile, visibleKidsTiles()));
+        const clone = tile.cloneNode(true);
+        clone.setAttribute('aria-hidden', 'true');
+        clone.tabIndex = -1;
+        kidsTrack.appendChild(clone);
       });
-
-      if (kidsShowAll) {
-        const label = kidsShowAll.querySelector('span');
-        if (label) label.textContent = `Ver todas as ${kidsTiles.length} fotos`;
-        kidsShowAll.addEventListener('click', () => {
-          const open = kidsMasonry.classList.toggle('show-all');
-          kidsShowAll.setAttribute('aria-expanded', String(open));
-          if (label) label.textContent = open ? 'Mostrar menos' : `Ver todas as ${kidsTiles.length} fotos`;
-          const arrow = kidsShowAll.querySelector('.cta-arrow');
-          if (arrow) arrow.textContent = open ? '↑' : '↓';
-          if (!open) document.getElementById('galeria-kids')?.scrollIntoView({ behavior: prefersReducedMotion ? 'auto' : 'smooth', block: 'start' });
-          if (typeof ScrollTrigger !== 'undefined' && ScrollTrigger.refresh) ScrollTrigger.refresh();
-          window.dispatchEvent(new Event('resize'));
-        });
-      }
+      Array.from(kidsTrack.querySelectorAll('.kids-tile')).forEach((tile, i) => {
+        tile.addEventListener('click', () => openLightbox(kidsTiles[i % kidsTiles.length], kidsTiles));
+      });
     }
 
     if (lightboxPrev) lightboxPrev.addEventListener('click', () => renderLightboxSlide(currentLightboxIdx - 1, true));
